@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RepIndex</string>
+    <string name="top_bar_title">10-Week Home Workout</string>
+
+    <!-- Navigation tabs -->
+    <string name="tab_plan_moves">Plan &amp; Moves</string>
+    <string name="tab_jargon_decoder">Jargon Decoder</string>
+    <string name="tab_protein_fuel">Protein &amp; Fuel</string>
+    <string name="tab_live_tracker">Live Tracker</string>
+
+    <!-- Tab 1: Plan & Moves -->
+    <string name="hero_title">Look Bigger in 10 Weeks (At Home)</string>
+    <string name="hero_subtitle">3 Target Zones • 3 Days a Week • Zero Gym Needed</string>
+    <string name="split_label_workout">WORKOUT</string>
+    <string name="split_label_rest">REST &amp; GROW</string>
+    <string name="split_rest_note">Muscles repair and grow thicker on rest days—never skip recovery between Mon, Wed, and Fri sessions.</string>
+    <string name="section_target_zones">3 Target Zones</string>
+    <string name="section_five_exercises">5 Core Home Moves</string>
+    <string name="tap_for_form_guide">Tap for animated form &amp; cues</string>
+    <string name="sheet_form_demo">Live Form Demonstration</string>
+    <string name="sheet_home_gear">Home Gear</string>
+    <string name="sheet_form_cues">Step-by-Step Form Cues</string>
+    <string name="sheet_mistakes_avoid">Common Mistakes to Avoid</string>
+    <string name="cd_close_sheet">Close exercise details</string>
+
+    <!-- Tab 2: Jargon Decoder -->
+    <string name="search_jargon_placeholder">Search workout terms…</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="jargon_empty_title">No matching terms</string>
+    <string name="jargon_empty_subtitle">Try searching reps, sets, AMRAP, eccentric, surplus, or brachialis.</string>
+    <string name="jargon_clear_button">Clear Search</string>
+    <string name="jargon_example_prefix">Example:</string>
+
+    <!-- Tab 3: Protein & Fuel -->
+    <string name="calc_title">Daily Protein &amp; Calorie Calculator</string>
+    <string name="calc_weight_label">Bodyweight (kg)</string>
+    <string name="calc_weight_range_hint">Range: 35–120 kg</string>
+    <string name="calc_daily_protein_label">Daily Protein Target</string>
+    <string name="calc_per_meal_label">Per-Meal Split (3 Meals)</string>
+    <string name="calc_surplus_label">Daily Surplus Rule</string>
+    <string name="calc_surplus_value">+300 kcal/day</string>
+    <string name="food_examples_title">Everyday Home Food Examples</string>
+    <string name="food_filter_all">All</string>
+    <string name="food_filter_veg">Vegetarian</string>
+    <string name="food_filter_egg">Eggetarian</string>
+    <string name="growth_rules_title">3 Non-Negotiable Growth Rules</string>
+
+    <!-- Tab 4: Live Tracker -->
+    <string name="timer_title">Monochrome Rest Timer</string>
+    <string name="timer_done_badge">TIME UP — NEXT SET</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_reset">Reset</string>
+    <string name="calendar_title">10-Week Consistency Grid</string>
+    <string name="calendar_subtitle">30 workouts total • Tap any slot to toggle</string>
+    <string name="checklist_title">15-Set Session Checklist</string>
+    <string name="checklist_reset_session">Reset Session</string>
+    <string name="checklist_finish_log">Finish &amp; Log Workout</string>
+    <string name="checklist_start_60s_rest">Start 60s Rest</string>
+    <string name="snackbar_workout_logged">Workout logged to your 10-week calendar.</string>
+    <string name="snackbar_calendar_full">All 30 workouts in the 10-week plan are completed!</string>
+</resources>

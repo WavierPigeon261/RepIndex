@@ -1,0 +1,6 @@
+{
+  "name": "RepIndex",
+  "description": "10-Week Home Workout Guide & Interactive Companion with animated form guides, workout jargon decoder, protein calculator, and live rest-timer session tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
